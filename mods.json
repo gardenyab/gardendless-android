@@ -2,25 +2,25 @@
   "mods": [
     {
       "name": "Russian localization",
-      "desc": "Complete Russian localization for Plants vs. Zombies 2: Gardendless with built-in proportional Cyrillic fonts matched to the game's original typography."
+      "desc": "Complete Russian localization for Plants vs. Zombies 2: Gardendless with built-in proportional Cyrillic fonts matched to the game's original typography.",
       "icon": null,
       "versions": {
         "1.3": {
           "linkToZip": "https://github.com/gardenyab/gardendless-archives/releases/download/russian-translation.0.1/pvzge-russian-0.16.31.zip",
           "gpNextversion": ">=1.6.4",
-          "gameVersion": "=0.16.31",
+          "gameVersion": "=0.16.31"
         }
       }
     },
     {
       "name": "1 coin shop",
-      "desc": "Classic PvZ2-style 1 Coin Shop for Plants vs. Zombies 2: Gardendless — every plant, every costume (no daily rotation), every upgrade, and every resource pack in the Shop costs 1 Coin."
+      "desc": "Classic PvZ2-style 1 Coin Shop for Plants vs. Zombies 2: Gardendless — every plant, every costume (no daily rotation), every upgrade, and every resource pack in the Shop costs 1 Coin.",
       "icon": null,
       "versions": {
         "1.0": {      
           "linkToZip": "https://github.com/gardenyab/gardendless-archives/releases/download/1coin-shop.0.1/pvzge-1coin-shop-0.16.31.zip",
           "gpNextversion": ">=1.6.4",
-          "gameVersion": "=0.16.31",
+          "gameVersion": "=0.16.31"
         }
       }
     }
