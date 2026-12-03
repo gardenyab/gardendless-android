@@ -3,16 +3,22 @@
     {
       "name": "0.16.24 Lite",
       "gpNext": "GP-Next 1.6.1",
+      "desc": "Lite version for devices with 8Gb RAM",
+      "type": "lite",
       "url": "https://github.com/gardenyab/gardendless-archives/releases/download/v0.16.24.lite.1.6.1/pvzge-0.16.24-1.6.1.zip"
     },
     {
       "name": "0.16.24 Potato",
       "gpNext": "GP-Next 1.6.1",
+      "desc": "Potato version for older devices with 4Gb RAM or less",
+      "type": "potato",
       "url": "https://github.com/gardenyab/gardendless-archives/releases/download/v0.16.24.potato.1.6.1/pvzge-potato.zip"
     },
     {
       "name": "0.16.31 Lite",
       "gpNext": "GP-Next 1.6.4",
+      "desc": "Lite version for devices with 8Gb RAM",
+      "type": "lite",
       "url": "https://github.com/gardenyab/gardendless-archives/releases/download/v0.16.31.lite.1.6.4/pvzge-lite-0.16.31-1.6.4.zip"
     }
   ]
